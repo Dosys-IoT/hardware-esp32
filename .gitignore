@@ -1,0 +1,14 @@
+.pio/
+.vscode/
+*.o
+*.elf
+*.bin
+*.map
+*.uf2
+*.log
+
+src/config/Secrets.h
+.env
+*.db
+*.sqlite
+*.sqlite3
